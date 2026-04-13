@@ -1,4 +1,4 @@
-# last-podcast
+# last-podcast [![CI](https://github.com/ezefranca/podcast.fm/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ezefranca/podcast.fm/actions/workflows/ci.yml)
 
 `last-podcast` is a Swift command line tool for reading local podcast-player data and emitting a normalized snapshot as text or JSON.
 
